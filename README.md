@@ -6,7 +6,7 @@ willing to pay the price.
 
 - CurseForge: <https://www.curseforge.com/minecraft/mc-mods/curses-legacy>
 - Issues: <https://github.com/shaklah/curses_legacy/issues>
-- Current version: **0.1.1c**
+- Current version: **0.1.1c** | [Changelog](CHANGELOG.md)
 - License: MIT
 
 > 0.1.1c is the first public release after a full rewrite of the original
