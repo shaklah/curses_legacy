@@ -1,0 +1,84 @@
+{
+	"insanity": {
+		"category": "ambient",
+		"sounds": [
+			{ "name": "minecraft:ambient/nether/basalt_deltas/ambience", "stream": true }
+		]
+	},
+	"insanity_surge": {
+		"category": "ambient",
+		"sounds": [
+			"minecraft:ambient/nether/soulsand_valley/mood4"
+		]
+	},
+	"insanity_surge_intense": {
+		"category": "ambient",
+		"sounds": [
+			"curseslegacy:insanity_whisper"
+		]
+	},
+	"heart_burst": {
+		"subtitle": "subtitles.curseslegacy.heart_burst",
+		"sounds": [
+			{ "name": "curseslegacy:blast", "volume": 0.85 }
+		]
+	},
+	"heartbeat": {
+		"category": "ambient",
+		"sounds": [
+			"curseslegacy:heartbeat"
+		]
+	},
+	"swish": {
+		"category": "ambient",
+		"sounds": [
+			"minecraft:block/azalea_leaves/break2",
+			"minecraft:block/azalea_leaves/break5",
+			"minecraft:ambient/nether/soulsand_valley/mood1",
+			"minecraft:ambient/nether/soulsand_valley/mood3"
+		]
+	},
+	"shadow_whisper": {
+		"category": "ambient",
+		"sounds": [
+			"minecraft:ambient/cave/cave1"
+		]
+	},
+	"whoosh": {
+		"category": "hostile",
+		"subtitle": "subtitles.curseslegacy.whoosh",
+		"sounds": [
+			{ "name": "minecraft:mob/phantom/flap2", "volume": 0.48 }
+		]
+	},
+  "curse_absorbe": {
+    "subtitle": "subtitles.curseslegacy.sunder_charge",
+    "sounds": [
+      {
+        "name": "curseslegacy:sunder_charge",
+        "stream": false
+      }
+    ]
+  },
+  "phantom_wing": {
+    "subtitle": "subtitles.curseslegacy.phantom_wing",
+    "sounds": [
+      { "name": "curseslegacy:phantom_wing", "attenuation_distance": 16 }
+    ]
+  },
+  "sunder_hold": {
+    "sounds": [
+      { "name": "curseslegacy:sunder_hold", "attenuation_distance": 16 }
+    ]
+  },
+  "cursed_blast": {
+    "subtitle": "subtitles.curseslegacy.sunder_blast",
+    "sounds": [
+      {
+        "name": "curseslegacy:sunder_blast",
+        "attenuation_distance": 24,
+        "stream": false
+      }
+    ]
+  }
+}

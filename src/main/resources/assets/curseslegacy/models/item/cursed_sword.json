@@ -1,0 +1,36 @@
+{
+  "loader": "forge:separate_transforms",
+  "gui_light": "front",
+  "textures": {
+    "particle": "curseslegacy:item/cursed_sword_animated"
+  },
+  "base": {
+    "parent": "curseslegacy:item/cursed_sword_held"
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "item/handheld",
+      "textures": {
+        "layer0": "curseslegacy:item/cursed_sword_animated"
+      }
+    },
+    "ground": {
+      "parent": "item/handheld",
+      "textures": {
+        "layer0": "curseslegacy:item/cursed_sword_animated"
+      }
+    },
+    "fixed": {
+      "parent": "item/handheld",
+      "textures": {
+        "layer0": "curseslegacy:item/cursed_sword_animated"
+      }
+    },
+    "head": {
+      "parent": "item/handheld",
+      "textures": {
+        "layer0": "curseslegacy:item/cursed_sword_animated"
+      }
+    }
+  }
+}
