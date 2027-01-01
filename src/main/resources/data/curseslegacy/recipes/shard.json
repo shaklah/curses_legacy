@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "curseslegacy:heart_of_hate"
+    }
+  ],
+  "result": {
+    "item": "curseslegacy:shard_of_hate",
+    "count": 9
+  }
+}

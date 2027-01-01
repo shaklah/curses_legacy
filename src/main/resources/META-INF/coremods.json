@@ -1,0 +1,5 @@
+{
+  "curseslegacy_hearts": "coremods/hearts.js",
+  "curseslegacy_appleskin": "coremods/appleskin.js",
+  "curseslegacy_equipment": "coremods/equipment.js"
+}

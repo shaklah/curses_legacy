@@ -1,0 +1,41 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT License"
+
+[[mods]]
+modId="curseslegacy"
+version="${modVersion}"
+displayName="Curses Legacy"
+displayURL="https://www.curseforge.com/minecraft/mc-mods/curses-legacy"
+logoFile="logo.png"
+credits="ShaKlaH"
+authors="ShaKlaH"
+description="Get power of the fallen god"
+
+[[dependencies.curseslegacy]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.curseslegacy]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1]"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.curseslegacy]]
+    modId="curios"
+    mandatory=true
+    versionRange="[5.4.2,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.curseslegacy]]
+    modId="irons_spellbooks"
+    mandatory=false
+    versionRange="[0,)"
+    ordering="AFTER"
+    side="BOTH"
